@@ -1,0 +1,29 @@
+name: elisabeth
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - sqlite
+  - faiss-cpu
+  - python-dotenv
+  - tesseract
+  - openjdk
+  - pip:
+    - yfinance
+    - requests
+    - beautifulsoup4
+    - pymupdf
+    - pdfminer.six
+    - playwright
+    - tabula-py
+    - pytesseract
+    - sentence-transformers
+    - transformers
+    - huggingface-hub
+    - langchain
+    - tiktoken
